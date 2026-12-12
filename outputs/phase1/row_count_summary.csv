@@ -1,0 +1,9 @@
+category,rows,accepted_as_reading
+unique_single,864000,True
+exact_repeat_kept,12000,True
+exact_repeat_dropped,12000,False
+format_variant_kept,0,True
+format_variant_dropped,0,False
+conflict_unresolved,0,False
+missing_id,0,False
+TOTAL_RECEIVED,888000,
