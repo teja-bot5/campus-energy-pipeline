@@ -1,0 +1,14 @@
+column,cleaned_dtype,total_rows,non_null_count,null_count,null_pct,untrimmed_count,unique_count,invalid_value_count,flagged_issue_count,negative_count,zero_count
+source_row_number,int64,876000,876000,0,0.0,0,876000,0,0,0,0
+record_id,object,876000,876000,0,0.0,0,876000,0,0,0,0
+meter_reading_id,object,876000,876000,0,0.0,0,876000,0,0,0,0
+building_id,object,876000,876000,0,0.0,0,50,0,0,0,0
+building_type,object,876000,876000,0,0.0,0,5,0,0,0,0
+reading_time,datetime64[ns],876000,876000,0,0.0,0,17520,0,0,0,0
+floor_area_sqm,float64,876000,876000,0,0.0,0,50,0,0,0,0
+occupancy_count,Int64,876000,874248,1752,0.2,0,864,0,1752,0,0
+outdoor_temp_c,float64,876000,875121,879,0.1003,0,155,0,879,0,0
+energy_kwh,float64,876000,870744,5256,0.6,0,12004,876,6132,876,0
+meter_status,object,876000,876000,0,0.0,0,3,1752,1752,0,0
+source_batch,object,876000,876000,0,0.0,0,2,0,0,0,0
+phase1_category,object,876000,876000,0,0.0,0,2,0,0,0,0

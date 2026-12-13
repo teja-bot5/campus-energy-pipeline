@@ -1,0 +1,26 @@
+flag_name,true_count,false_count,true_pct,meaning
+missing_identifier,0,876000,0.0,"True when any required identifier (record_id, meter_reading_id, building_id, source_batch) is missing."
+invalid_identifier,0,876000,0.0,True when a non-missing identifier fails its expected format pattern.
+duplicate_reading,0,876000,0.0,True when a meter_reading_id or record_id appears more than once in Phase 2 input.
+repeated_building_timestamp,0,876000,0.0,True when more than one row shares the same building_id and valid reading_time.
+invalid_timestamp,0,876000,0.0,"True when reading_time is missing, malformed, or uses an ambiguous date format."
+non_hourly_timestamp,0,876000,0.0,True when reading_time is valid but not on an exact hour boundary.
+timestamp_out_of_range,0,876000,0.0,True when reading_time falls outside 2024-01-02 00:00:00 to 2025-12-31 23:00:00.
+unknown_building_type,0,876000,0.0,True when building_type is missing or not in the confirmed campus building categories.
+missing_energy,5256,870744,0.6,True when energy_kwh is empty or a null marker such as UNKNOWN.
+negative_energy,876,875124,0.1,True when energy_kwh is strictly below 0 kWh.
+invalid_energy,6132,869868,0.7,"True when energy_kwh is missing, non-numeric, non-finite, or negative."
+invalid_floor_area,0,876000,0.0,"True when floor_area_sqm is missing, non-numeric, <= 0, or inconsistent for a building."
+missing_occupancy,1752,874248,0.2,True when occupancy_count is empty or a null marker.
+invalid_occupancy,0,876000,0.0,"True when occupancy_count is negative, fractional, non-numeric, non-finite, or > 10000."
+missing_temperature,879,875121,0.1003,True when outdoor_temp_c is empty or a null marker such as N/A.
+invalid_temperature,0,876000,0.0,"True when outdoor_temp_c is non-numeric, non-finite, or outside [-50, 60] C."
+missing_meter_status,0,876000,0.0,True when meter_status is empty or a generic null marker.
+unknown_meter_status,0,876000,0.0,"True when meter_status is non-missing but not in {OK, ESTIMATED, MISSING}."
+is_estimated_reading,8760,867240,1.0,True when meter_status is ESTIMATED.
+meter_status_mismatch,1752,874248,0.2,True when meter_status contradicts the recorded energy_kwh value.
+high_energy_review,9382,866618,1.071,True when a valid reading exceeds its building-hour 99th percentile (group n >= 30).
+needs_review,24274,851726,2.771,"True when a reading is excluded from valid readings (is_valid_reading=False), flagged as a high-energy outlier (high_energy_review), or has invalid_floor_area, invalid_occupancy, invalid_temperature, or unknown_building_type. Missing occupancy or missing temperature alone does not trigger needs_review when the electricity reading is otherwise valid."
+is_valid_reading,861108,14892,98.3,"True when identifiers, timestamp, energy_kwh (>= 0), and meter_status (OK) all pass validation."
+is_valid_for_intensity,861108,14892,98.3,True when is_valid_reading is True and floor_area_sqm is valid for kWh/sqm calculations.
+is_usable_with_estimated,869868,6132,99.3,True when is_valid_reading is True or an otherwise valid ESTIMATED reading is included.

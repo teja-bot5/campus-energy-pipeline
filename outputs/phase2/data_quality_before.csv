@@ -1,0 +1,14 @@
+column,existing_dtype,expected_dtype,total_rows,non_empty_count,empty_count,whitespace_only_count,null_marker_count,missing_total,missing_pct,untrimmed_count,unique_count,invalid_format_or_value_count,negative_count,zero_count,recommended_treatment
+source_row_number,object,int64,876000,876000,0,0,0,0,0.0,0,876000,0,0,0,Preserve string metadata and verify non-empty
+record_id,object,string,876000,876000,0,0,0,0,0.0,0,876000,0,0,0,Preserve as string with leading zeros; trim outer spaces if any; validate format
+meter_reading_id,object,string,876000,876000,0,0,0,0,0.0,0,876000,0,0,0,Preserve as string with leading zeros; trim outer spaces if any; validate format
+building_id,object,string,876000,876000,0,0,0,0,0.0,0,50,0,0,0,Preserve as string with leading zeros; trim outer spaces if any; validate format
+building_type,object,string (category),876000,876000,0,0,0,0,0.0,5961,10,0,0,0,Trim spaces and standardize capitalization to canonical building categories
+reading_time,object,datetime64[ns],876000,876000,0,0,0,0,0.0,0,17520,0,0,0,"Parse unambiguous ISO timestamps; flag unparseable, non-hourly, or out-of-range dates"
+floor_area_sqm,object,float64,876000,876000,0,0,0,0,0.0,0,50,0,0,0,Convert to float64; verify > 0 and constant per building
+occupancy_count,object,Int64,876000,874248,1752,0,0,1752,0.2,0,865,0,0,0,Convert blanks to null; preserve 0; flag negative or fractional without rounding
+outdoor_temp_c,object,float64,876000,875121,0,0,879,879,0.1003,0,156,0,0,0,Convert null markers (e.g. N/A) to NaN; allow valid negative C; flag out-of-bounds
+energy_kwh,object,float64,876000,870744,4380,0,876,5256,0.6,0,12006,876,876,0,Convert valid numbers to float64; preserve 0; null markers -> NaN; flag negative values
+meter_status,object,string (category),876000,876000,0,0,0,0,0.0,0,3,0,0,0,Preserve OK/ESTIMATED/MISSING codes; flag unknown statuses and cross-check vs energy_kwh
+source_batch,object,string,876000,876000,0,0,0,0,0.0,0,2,0,0,0,Preserve string metadata and verify non-empty
+phase1_category,object,string,876000,876000,0,0,0,0,0.0,0,2,0,0,0,Preserve string metadata and verify non-empty

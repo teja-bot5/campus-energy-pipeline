@@ -1,0 +1,125 @@
+{
+  "run_id": "20261213T051053Z-a29362",
+  "run_started_utc": "2026-12-13T05:10:53.100780+00:00",
+  "run_finished_utc": "2026-12-13T05:11:46.728420+00:00",
+  "phase1_run_id": "20261212T165837Z-fdca82",
+  "input_file": "data/processed/phase1_unique_readings.csv",
+  "cleaned_output_file": "data/processed/phase2_cleaned_readings.csv",
+  "audit_output_file": "data/processed/phase2_audit_log.csv",
+  "input_rows": 876000,
+  "output_rows": 876000,
+  "unique_buildings": 50,
+  "unique_meter_reading_ids": 876000,
+  "identifier_summary": {
+    "missing_identifier": 0,
+    "invalid_identifier": 0,
+    "duplicate_reading": 0
+  },
+  "building_type_summary": {
+    "standardized_building_type_rows": 9031,
+    "unknown_building_type": 0,
+    "buildings_with_inconsistent_type": 0
+  },
+  "timestamp_summary": {
+    "invalid_timestamp": 0,
+    "non_hourly_timestamp": 0,
+    "timestamp_out_of_range": 0,
+    "repeated_building_timestamp": 0,
+    "min_timestamp": "2024-01-02 00:00:00",
+    "max_timestamp": "2025-12-31 23:00:00"
+  },
+  "meter_status_summary": {
+    "standardized_meter_status": 0,
+    "missing_meter_status": 0,
+    "unknown_meter_status": 0,
+    "estimated_readings": 8760
+  },
+  "energy_summary": {
+    "missing_energy": 5256,
+    "non_numeric_or_infinite_energy": 0,
+    "negative_energy": 876,
+    "zero_energy": 0,
+    "invalid_energy": 6132,
+    "meter_status_mismatch": 1752
+  },
+  "floor_area_summary": {
+    "invalid_floor_area": 0,
+    "inconsistent_building_floor_area_rows": 0
+  },
+  "occupancy_summary": {
+    "missing_occupancy": 1752,
+    "invalid_occupancy": 0,
+    "fractional_occupancy": 0,
+    "negative_occupancy": 0
+  },
+  "temperature_summary": {
+    "missing_temperature": 879,
+    "invalid_temperature": 0
+  },
+  "validity_summary": {
+    "valid_readings": 861108,
+    "invalid_or_excluded_readings": 14892,
+    "valid_for_intensity": 861108,
+    "usable_with_estimated": 869868,
+    "high_energy_review": 9382,
+    "needs_review": 24274
+  },
+  "audit_summary": {
+    "total_audit_events": 37688,
+    "unique_affected_rows": 35605,
+    "severity_counts": {
+      "Review": 20773,
+      "Info": 9031,
+      "Error": 7884
+    }
+  },
+  "coverage_campus_summary": [
+    {
+      "period": "FULL_PERIOD",
+      "window_start": "2024-01-02 00:00:00",
+      "window_end": "2025-12-31 23:00:00",
+      "building_id": "CAMPUS_TOTAL",
+      "building_type": "ALL",
+      "expected_reading_count": 876000,
+      "delivered_unique_count": 876000,
+      "missing_slot_count": 0,
+      "valid_reading_count": 861108,
+      "estimated_reading_count": 8760,
+      "invalid_reading_count": 14892,
+      "coverage_numerator": 861108,
+      "coverage_denominator": 876000,
+      "coverage_pct": 98.3,
+      "coverage_with_estimated_pct": 99.3,
+      "meets_90pct_threshold": true
+    },
+    {
+      "period": "LATEST_COMPLETE_QUARTER_2025Q4",
+      "window_start": "2025-10-01 00:00:00",
+      "window_end": "2025-12-31 23:00:00",
+      "building_id": "CAMPUS_TOTAL",
+      "building_type": "ALL",
+      "expected_reading_count": 110400,
+      "delivered_unique_count": 110400,
+      "missing_slot_count": 0,
+      "valid_reading_count": 108524,
+      "estimated_reading_count": 1104,
+      "invalid_reading_count": 1876,
+      "coverage_numerator": 108524,
+      "coverage_denominator": 110400,
+      "coverage_pct": 98.3007,
+      "coverage_with_estimated_pct": 99.3007,
+      "meets_90pct_threshold": true
+    }
+  ],
+  "checks": {
+    "row_count_preserved": true,
+    "source_row_numbers_unique": true,
+    "no_invalid_energy_marked_valid": true,
+    "no_non_ok_marked_valid": true,
+    "no_invalid_ts_marked_valid": true,
+    "audit_reconciles_with_rule_register": true,
+    "audit_rows_traceable_to_source": true,
+    "coverage_rows_generated": true
+  },
+  "final_status": "PASS"
+}
