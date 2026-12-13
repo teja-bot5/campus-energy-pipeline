@@ -1,0 +1,2 @@
+total_readings,unique_readings,total_buildings,valid_readings,invalid_readings,valid_percentage,missing_energy,negative_energy,invalid_energy,meter_status_mismatches,records_needing_review,high_energy_review_records
+876000,876000,50,861108,14892,98.30,5256,876,6132,1752,24274,9382
