@@ -2,13 +2,13 @@
 import pandas as pd
 from pathlib import Path
 
-RAW_FILE = "data/raw/UC01_Campus_Energy_Unclean_888k.csv"
+RAW_FILE = "data/processed/phase2_cleaned_readings.csv"
 OUT = Path("outputs/phase4")
 OUT.mkdir(parents=True, exist_ok=True)
 
 # Load raw dataset
 df = pd.read_csv(RAW_FILE)
-
+df = df[df["is_valid_reading"] == True].copy()
 # Convert columns
 df["reading_time"] = pd.to_datetime(
     df["reading_time"], errors="coerce"
@@ -31,23 +31,6 @@ quarter = df[
     (df["reading_time"] < "2026-01-01")
 ].copy()
 
-# Provisional validity rules
-quarter = quarter.dropna(subset=[
-    "meter_reading_id", "building_id",
-    "reading_time", "energy_kwh",
-    "floor_area_sqm"
-])
-
-quarter = quarter[
-    (quarter["meter_status"] == "OK") &
-    (quarter["energy_kwh"] >= 0) &
-    (quarter["floor_area_sqm"] > 0)
-].copy()
-
-# Remove repeated readings provisionally
-quarter = quarter.drop_duplicates(
-    subset="meter_reading_id", keep="first"
-)
 
 # Calculate building-level results
 result = quarter.groupby("building_id").agg(
