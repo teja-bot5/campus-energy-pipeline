@@ -125,3 +125,4 @@ Good places to start reading:
 ## Working on the repo
 
 `main` is protected. Make a branch, push it, open a pull request. Don't commit anything from `data/`. Details in [`docs/branching.md`](docs/branching.md).
+

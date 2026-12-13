@@ -36,3 +36,4 @@ Phase 2 checked that every `building_id` has one `building_type` and one `floor_
 ## Rerunning
 
 Running Phases 1–5 again from the same raw file gives the same counts, totals and shortlist. Only run IDs and timestamps in the summary files change.
+

@@ -18,3 +18,4 @@ Counts below are from the raw file (Phase 1 `outputs/phase1/column_profile.csv` 
 | source_batch | Delivery batch | text | `CAMPUS_2024` | `CAMPUS_2024` 438,000, `CAMPUS_2025` 438,000, `REPLAY_Q4_2025` 12,000 | Ignored when comparing repeats (P1-08) |
 
 Raw counts include the 12,000 replayed rows, so they are slightly higher than the Phase 2 counts on 876,000 unique readings.
+
