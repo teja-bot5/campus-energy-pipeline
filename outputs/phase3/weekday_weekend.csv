@@ -1,3 +1,3 @@
-day_type,total_kwh,average_kwh,reading_count
-Weekday,25248899.01,41.00498091764217,615752
-Weekend,9284671.89,37.841633748512365,245356
+day_type,total_readings,valid_readings,total_kwh,average_kwh,valid_reading_rate_pct,intensity_kwh_per_sqm_hr
+Weekday,626400,615752,25248899.01,41.00498091764217,98.3,0.005813561567518747
+Weekend,249600,245356,9284671.89,37.841633748512365,98.3,0.005365094556201949

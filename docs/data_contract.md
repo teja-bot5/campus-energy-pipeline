@@ -42,4 +42,17 @@ Changing a file name or column in this list? Tell the whole team **before** you 
 - Audit trail & reports: `data/processed/phase2_audit_log.csv` (`37,688` events across `35,605` rows) and `outputs/phase2/` (`data_quality_before.csv`, `data_quality_after.csv`, `quality_flag_summary.csv`, `rule_register.csv`, `status_vs_energy.csv`, `coverage_summary.csv`, `cleaning_summary.json`, `validation_report.md`).
 
 ## Phase 3 / 4 → Phase 5
-_Members 3 & 4 fill this in: the output tables/CSVs and the chart files._
+Both scripts read `data/processed/phase2_cleaned_readings.csv` and use only `is_valid_reading == True` rows for kWh. All rows are the denominator for valid-reading rates.
+
+**Phase 3 (`outputs/phase3/`)**: `building_consumption.csv`, `type_consumption.csv`, `monthly_consumption.csv`, `hourly_consumption.csv`, `weekday_weekend.csv`.
+- Each table has `total_readings`, `valid_readings`, `valid_reading_rate_pct`, `total_kwh`, `average_kwh`, `intensity_kwh_per_sqm_hr`.
+- Building types are compared by intensity (kWh per sqm per valid hour), not total kWh, because the types have different numbers of buildings (Academic 20, Residence 12, Administration 8, Library 5, Recreation 5).
+- `monthly_consumption.csv` marks 2024-01 as a partial month (data starts 2024-01-02).
+- Charts: `building_chart.png`, `type_chart.png`, `monthly_chart.png`, `hourly_chart.png`, `weekday_weekend_chart.png`.
+
+**Phase 4 (`outputs/phase4/`)**
+- `energy_intensity.csv`: all 50 buildings for the latest complete quarter, with `valid_hours`, `expected_hours`, `coverage_pct`, `eligible`, `intensity`.
+- `type_medians.csv`: median intensity per building type (eligible buildings only).
+- `building_ranking.csv`: eligible buildings ranked by `relative_intensity` = intensity ÷ type median.
+- `top_five_buildings.csv`: the shortlist (up to 5).
+- `ranking_summary.json`: period, expected hours, coverage threshold, shortlist, rules.
