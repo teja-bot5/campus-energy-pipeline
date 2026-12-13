@@ -1,0 +1,19 @@
+{
+  "period": "2025Q4",
+  "window": [
+    "2025-10-01 00:00:00",
+    "2025-12-31 23:00:00"
+  ],
+  "expected_hours_per_building": 2208,
+  "min_coverage_pct": 90,
+  "buildings_total": 50,
+  "buildings_eligible": 50,
+  "shortlist": [
+    "BLD041",
+    "BLD007",
+    "BLD019",
+    "BLD033",
+    "BLD050"
+  ],
+  "rules": "is_valid_reading == True; intensity = kWh / (valid hours x floor_area_sqm); rank by intensity / building_type median"
+}
