@@ -1,18 +1,30 @@
-# data never goes to GitHub
+# Data - Never upload datasets
 data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 *.csv.gz
-/src/phase2_cleaning/phase2_cleaned_readings.zip
-# python
+
+# Large dataset archives
+*.zip
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
 .venv/
 venv/
 .ipynb_checkpoints/
-# os / editor
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# OS and editors
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+# Logs
+*.log

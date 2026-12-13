@@ -1,0 +1,11 @@
+check,status,details
+Building count,PASS,"Phase 3 buildings: 50, Phase 4 expected: 50"
+Unique building IDs,PASS,Each building must appear exactly once.
+Coverage eligibility,PASS,Minimum coverage: 90%
+Energy intensity calculation,PASS,Intensity = total kWh / (valid hours x floor area)
+Peer-relative intensity,PASS,Relative intensity = building intensity / type median
+Ranking order,PASS,Buildings must be ranked from highest to lowest relative intensity.
+Top-five shortlist,PASS,"Expected: ['BLD041', 'BLD007', 'BLD019', 'BLD033', 'BLD050']; Actual: ['BLD041', 'BLD007', 'BLD019', 'BLD033', 'BLD050']"
+Shortlist size,PASS,Number of shortlisted buildings: 5
+Total energy reconciliation,PASS,Building: 34533570.90 kWh | Type: 34533570.90 kWh | Monthly: 34533570.90 kWh
+Valid reading reconciliation,PASS,Building: 861108 | Type: 861108 | Monthly: 861108

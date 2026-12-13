@@ -1,0 +1,21 @@
+check,status,details
+Monthly record count,PASS,"Python=24, SQL=24"
+Monthly period alignment,PASS,Month labels match
+Monthly valid readings,PASS,Maximum difference = 0.00000000
+Monthly total energy,PASS,Maximum difference = 0.00000000
+Monthly average energy,PASS,Maximum difference = 0.00493416
+Building count,PASS,"Python=50, SQL=50"
+Building ID alignment,PASS,All building IDs match
+Building total energy,PASS,Maximum difference = 0.00000000
+Building valid readings,PASS,Maximum difference = 0.00000000
+Building type alignment,PASS,All building types match
+Building type total energy,PASS,Maximum difference = 0.00000000
+Hourly record count,PASS,24 hourly records expected
+Hourly valid readings,PASS,Maximum difference = 0.00000000
+Hourly total energy,PASS,Maximum difference = 0.00000000
+Weekday/weekend alignment,PASS,Categories match
+Weekday/weekend valid readings,PASS,Maximum difference = 0.00000000
+Weekday/weekend total energy,PASS,Maximum difference = 0.00000000
+Weekday/weekend average energy,PASS,Maximum difference = 0.00498092
+Peer-relative shortlist,PASS,"Python=['BLD041', 'BLD007', 'BLD019', 'BLD033', 'BLD050'], SQL=['BLD041', 'BLD007', 'BLD019', 'BLD033', 'BLD050']"
+Peer-relative intensity,PASS,Maximum difference = 0.00000120

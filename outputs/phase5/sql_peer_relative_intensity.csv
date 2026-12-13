@@ -1,0 +1,6 @@
+building_id,building_type,valid_reading_hours,coverage_percentage,energy_intensity,peer_median_intensity,relative_intensity
+BLD041,Library,2208,100.00,0.00660336,0.00540748,1.221153
+BLD007,Academic,2116,95.83,0.00520825,0.00426610,1.220846
+BLD019,Academic,2208,100.00,0.00506059,0.00426610,1.186233
+BLD033,Administration,2208,100.00,0.00414930,0.00358460,1.157537
+BLD050,Recreation,2116,95.83,0.00649609,0.00641895,1.012018
