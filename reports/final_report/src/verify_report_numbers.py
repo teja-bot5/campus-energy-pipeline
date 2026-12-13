@@ -72,3 +72,4 @@ check("Residence+Academic = 63.3%",
 
 print(f"\n{len(fails)} failed" if fails else "\nAll checks passed")
 sys.exit(1 if fails else 0)
+

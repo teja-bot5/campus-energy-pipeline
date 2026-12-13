@@ -468,3 +468,4 @@ footer(fig, "Source: phase4/building_ranking.csv. All 50 buildings met the ≥90
 save(fig, "fig08_relative_intensity_all.png")
 
 print("font used:", FONT)
+
