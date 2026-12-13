@@ -1,0 +1,6 @@
+meter_status,energy_quality_bucket,row_count,valid_reading_count,invalid_or_excluded_count
+ESTIMATED,positive,8760,0,8760
+MISSING,missing_or_null_marker,4380,0,4380
+OK,missing_or_null_marker,876,0,876
+OK,negative,876,0,876
+OK,positive,861108,861108,0
