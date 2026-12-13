@@ -2,11 +2,11 @@
 
 ### Data-Driven Energy Consumption Analysis and Conservation Planning
 
-\<p align="center">
+<p align="center">
 &#x20; \<strong>Team01 | Department of Computer Science and Engineering\</strong>\<br>
 &#x20; Dhanekula Institute of Engineering & Technology\<br>
 &#x20; Academic Year: 2026–2027
-\</p>
+</p>
 
 ---
 
